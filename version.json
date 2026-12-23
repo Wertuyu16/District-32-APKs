@@ -1,13 +1,15 @@
 {
- "codigo": 12,
- "nombre": "2.6",
- "tamano": 103200161,
- "sha256": "a586a65596aa8c21058d34b15f8612e7c7e7225155d0b7a16b661885b1aac3aa",
+ "codigo": 13,
+ "nombre": "2.7",
+ "tamano": 103066188,
+ "sha256": "9854eef4ee54ca0256253c03d70fcad5df861f5aca1677ff326fefe87881809e",
  "trozos": [
-  "apk/district_32_v2.6.apk"
+  "apk/district_32_v2.7.apk"
  ],
  "novedades": [
-  "Prueba de la actualización automática (el juego es igual que la 2.5)"
+  "Icono nuevo del juego",
+  "Fachadas de Tíncer: locales con sus dibujos, Correos, el cruce de Los Pescadores y el Lidl",
+  "Plano nuevo en el menú"
  ],
- "web": "https://raw.githubusercontent.com/Wertuyu16/District-32-APKs/main/apk/district_32_v2.6.apk"
+ "web": "https://raw.githubusercontent.com/Wertuyu16/District-32-APKs/main/apk/district_32_v2.7.apk"
 }
