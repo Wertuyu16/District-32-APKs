@@ -1,15 +1,15 @@
 {
- "codigo": 13,
- "nombre": "2.7",
- "tamano": 103066188,
- "sha256": "9854eef4ee54ca0256253c03d70fcad5df861f5aca1677ff326fefe87881809e",
+ "codigo": 14,
+ "nombre": "2.8",
+ "tamano": 103330264,
+ "sha256": "eaba0a55bf4390d72cec444997504ac31a38d552351ee7d89ff733ad475a6e41",
  "trozos": [
-  "apk/district_32_v2.7.apk"
+  "apk/district_32_v2.8.apk"
  ],
  "novedades": [
-  "Icono nuevo del juego",
-  "Fachadas de Tíncer: locales con sus dibujos, Correos, el cruce de Los Pescadores y el Lidl",
-  "Plano nuevo en el menú"
+  "Policía nueva: refuerzos, controles y cruces",
+  "Guagua y camión para conducir",
+  "Aceras completas en las esquinas"
  ],
- "web": "https://raw.githubusercontent.com/Wertuyu16/District-32-APKs/main/apk/district_32_v2.7.apk"
+ "web": "https://raw.githubusercontent.com/Wertuyu16/District-32-APKs/main/apk/district_32_v2.8.apk"
 }
