@@ -1,16 +1,13 @@
 {
- "codigo": 10,
- "nombre": "2.4",
+ "codigo": 12,
+ "nombre": "2.6",
  "tamano": 103200161,
- "sha256": "b95deed4e09625f547df7ef5eb9058a03d783191a35865971d4c06a39106f819",
+ "sha256": "a586a65596aa8c21058d34b15f8612e7c7e7225155d0b7a16b661885b1aac3aa",
  "trozos": [
-  "apk/district_32_v2.4.apk.001",
-  "apk/district_32_v2.4.apk.002",
-  "apk/district_32_v2.4.apk.003"
+  "apk/district_32_v2.6.apk"
  ],
  "novedades": [
-  "Se nota el peso de cada coche",
-  "Derrape largo con botón propio",
-  "Carrocería, ruedas, humo y marcas de goma"
- ]
+  "Prueba de la actualización automática (el juego es igual que la 2.5)"
+ ],
+ "web": "https://raw.githubusercontent.com/Wertuyu16/District-32-APKs/main/apk/district_32_v2.6.apk"
 }
