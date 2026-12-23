@@ -1,15 +1,15 @@
 {
- "codigo": 14,
- "nombre": "2.8",
- "tamano": 103330264,
- "sha256": "eaba0a55bf4390d72cec444997504ac31a38d552351ee7d89ff733ad475a6e41",
+ "codigo": 15,
+ "nombre": "2.9",
+ "tamano": 103760793,
+ "sha256": "971e01974af0959bccc3b423a69a2032a61114fcf6e6d94c562763e0a74111ae",
  "trozos": [
-  "apk/district_32_v2.8.apk"
+  "apk/district_32_v2.9.apk"
  ],
  "novedades": [
-  "Policía nueva: refuerzos, controles y cruces",
-  "Guagua y camión para conducir",
-  "Aceras completas en las esquinas"
+  "Calles, carriles y rotondas como en la vida real",
+  "Plaza de la Bocatería rehecha y locales a la vista",
+  "Vecino nuevo en el Callejón Luis Cascarilla"
  ],
- "web": "https://raw.githubusercontent.com/Wertuyu16/District-32-APKs/main/apk/district_32_v2.8.apk"
+ "web": "https://raw.githubusercontent.com/Wertuyu16/District-32-APKs/main/apk/district_32_v2.9.apk"
 }
