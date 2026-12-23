@@ -1,16 +1,16 @@
 {
- "codigo": 9,
- "nombre": "2.3",
- "tamano": 103187718,
- "sha256": "981aa67b085f97bd60ffcc6a297782247a7e9ef24f785e8ac7b1e7be399d2110",
+ "codigo": 10,
+ "nombre": "2.4",
+ "tamano": 103200161,
+ "sha256": "b95deed4e09625f547df7ef5eb9058a03d783191a35865971d4c06a39106f819",
  "trozos": [
-  "apk/district_32_v2.3.apk.001",
-  "apk/district_32_v2.3.apk.002",
-  "apk/district_32_v2.3.apk.003"
+  "apk/district_32_v2.4.apk.001",
+  "apk/district_32_v2.4.apk.002",
+  "apk/district_32_v2.4.apk.003"
  ],
  "novedades": [
-  "Menú con música, sonidos y la policía persiguiendo a la furgoneta roja",
-  "Los dos mapas pulidos: aceras, rotondas, calles laterales y locales con su nombre",
-  "Arreglados los escaloncitos donde se clavaba el coche"
+  "Se nota el peso de cada coche",
+  "Derrape largo con botón propio",
+  "Carrocería, ruedas, humo y marcas de goma"
  ]
 }
