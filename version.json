@@ -1,17 +1,15 @@
 {
- "codigo": 16,
- "nombre": "3.0",
- "tamano": 103794874,
- "sha256": "eb7fcf42fd4b53b8a507aabdaac3fac967b2b489016d7997c00bc7dd9db483be",
+ "codigo": 17,
+ "nombre": "3.1",
+ "tamano": 103885946,
+ "sha256": "d67a1593e4e66614571b0a15c68256113180b637eee81d5647c12afff4d49f22",
  "trozos": [
-  "apk/district_32_v3.0.apk"
+  "apk/district_32_v3.1.apk"
  ],
  "novedades": [
-  "Conducción de rally: el coche derrapa",
-  "Noche, lluvia, niebla y calima a elegir antes de correr",
-  "Visión de túnel y niebla a los lados",
-  "Ayuda al conducir en la pausa",
-  "Los récords empiezan de cero (los antiguos quedan guardados)"
+  "Dos recorridos nuevos por Santa Cruz: Centro y Los Campitos. Se bajan desde «Elige mapa», 34 MB cada uno.",
+  "Seis tipos de salto, con acelerón y fuego en el escape.",
+  "El tráfico rodea las rampas y espera su turno."
  ],
- "web": "https://raw.githubusercontent.com/Wertuyu16/District-32-APKs/main/apk/district_32_v3.0.apk"
+ "web": "https://raw.githubusercontent.com/Wertuyu16/District-32-APKs/main/apk/district_32_v3.1.apk"
 }
