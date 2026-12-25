@@ -1,15 +1,16 @@
 {
- "codigo": 17,
- "nombre": "3.1",
- "tamano": 103885946,
- "sha256": "d67a1593e4e66614571b0a15c68256113180b637eee81d5647c12afff4d49f22",
+ "codigo": 18,
+ "nombre": "3.2",
+ "tamano": 103869788,
+ "sha256": "9b3e98d4a1a3f1408aab3dc87f0095ff4884ce2354556cf20bf47c48fae8aa55",
  "trozos": [
-  "apk/district_32_v3.1.apk"
+  "apk/district_32_v3.2.apk"
  ],
  "novedades": [
-  "Dos recorridos nuevos por Santa Cruz: Centro y Los Campitos. Se bajan desde «Elige mapa», 34 MB cada uno.",
-  "Seis tipos de salto, con acelerón y fuego en el escape.",
-  "El tráfico rodea las rampas y espera su turno."
+  "El coche ya no frena solo en curvas, bajadas ni pasos de peatones. Con la ayuda en «completa» sí frena por ti.",
+  "El tranvía lleva sus cables y los tendidos van de poste a poste.",
+  "El mapa de Santa Cruz Centro se baja otra vez (34 MB).",
+  "Arreglada una rueda del Peón."
  ],
- "web": "https://raw.githubusercontent.com/Wertuyu16/District-32-APKs/main/apk/district_32_v3.1.apk"
+ "web": "https://raw.githubusercontent.com/Wertuyu16/District-32-APKs/main/apk/district_32_v3.2.apk"
 }
